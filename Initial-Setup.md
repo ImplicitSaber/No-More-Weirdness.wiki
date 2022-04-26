@@ -13,7 +13,7 @@ Now, this mod requires two things to work. A list will be provided below.
 2. Fabric API (1.18.2) from [here](https://www.curseforge.com/minecraft/mc-mods/fabric-api)
 
 Now that you have the JAR file(s), install FabricMC if you haven't already (look at the fabric documentation on their website, fabricmc.net) and copy both the ItsBeenFixed jar and the Fabric API jar to the mods folder at [MINECRAFTINSTANCE]/mods. Your Minecraft instance is one of the paths below:
-1. **Windows**: C:\Users\YourUsername\AppData\Roaming\.minecraft
+1. **Windows**: C:\Users\YourUsername\AppData\Roaming\\.minecraft
 2. **macOSX**: ~/Library/Application Support/minecraft/
 3. **Linux**: ~/.minecraft
 
