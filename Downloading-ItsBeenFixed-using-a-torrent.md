@@ -1,0 +1,7 @@
+In the case of downloading ItsBeenFixed, you could go with a direct option, like our releases page. However, a torrent allows sometimes faster downloads, and also the ability to contribute without code by seeding the torrent so other people can have faster downloads. Here are some tips on using a torrent to download this mod.
+## Procedure
+All you need to download ItsBeenFixed with a torrent is the torrent file from our releases page and a WebSeed compatible BitTorrent client (I recommend qBittorrent). It's as simple as opening the torrent file in your client of choice.
+## Best Practices
+One thing that many people do is they immediately quit out of the torrent after they finish their downloads, but you should really continue seeding it for a bit after downloading it to help other people downloading the file. Please attempt to seed the torrent, as I do not have every second of every day to seed the torrent. 
+## If the torrent is stalled
+In the event that the torrent is stalled, please download the file directly and then place it in the directory you were saving the file to. Now, your client will seed the file onto the network, basically un-stalling the torrent. Please continue to seed the file for a bit to allow other people to download it.
