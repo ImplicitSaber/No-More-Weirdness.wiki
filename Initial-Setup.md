@@ -8,8 +8,8 @@ Start by downloading the ItsBeenFixed jar file. There are 3 main methods:
 DO **NOT** DOWNLOAD THIS MOD FROM ANY SOURCE NOT LISTED HERE! No unofficial ports or just straight-up reposts can be guaranteed to be safe. Forks are fine, but make sure what you are downloading that appears to be this mod is open-source software. If you have an unofficial version, you cannot get support here.\
 \
 Now, this mod requires two things to work. A list will be provided below.
-1. FabricMC (Loader for 1.18.2) from [here](https://fabricmc.net/use/installer)
-2. Fabric API (1.18.2) from [here](https://www.curseforge.com/minecraft/mc-mods/fabric-api)
+1. FabricMC (Loader for 1.19.1) from [here](https://fabricmc.net/use/installer)
+2. Fabric API (1.19.1) from [here](https://www.curseforge.com/minecraft/mc-mods/fabric-api)
 
 Now that you have the JAR file(s), install FabricMC if you haven't already (look at the fabric documentation on their website, fabricmc.net) and copy both the ItsBeenFixed jar and the Fabric API jar to the mods folder at [MINECRAFTINSTANCE]/mods. Your Minecraft instance is one of the paths below:
 1. **Windows**: C:\Users\YourUsername\AppData\Roaming\\.minecraft
