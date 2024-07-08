@@ -1,1 +1,1 @@
-_It's Been Fixed_ Copyright (c) 2022 Red050911 licensed under the MIT license
+_No More Weirdness_ Copyright (c) 2024 ImplicitSaber licensed under the MIT license
